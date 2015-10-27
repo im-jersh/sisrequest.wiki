@@ -2,7 +2,7 @@
 
 * 3.2.1 Login
 * 3.2.8 Review Request
-* 3.2.9 Set Time Periods
+* 3.2.9 Set Time Periods (Removed)
 
 **Author: Derek Kedigh**
 
