@@ -1,4 +1,4 @@
-**Author: Ben Friedman**
+`**Author: Ben Friedman**`
 
 * 3.2.1 Login -- _Reviewer: David Casper_
 * 3.2.7 Review Request -- _Reviewer: Emeka Okoye_
