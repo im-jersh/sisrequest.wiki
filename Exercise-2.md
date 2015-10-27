@@ -34,5 +34,5 @@
 
 **Author: Caleb Albertson**
 
-* Introduction
-* Table of Contents
+* Introduction `Reviewer: Josh Reeves`
+* Table of Contents `Reviewer: Derek Kedigh`
