@@ -6,7 +6,7 @@
 
 **Author: Derek Kedigh**
 
-* Functional/Non-Functional Requirements -- Reviewr: Josh O'Steen
+* Functional/Non-Functional Requirements `Reviewr: Josh O'Steen`
  
 **Author: Josh O'Steen**
 
@@ -15,9 +15,9 @@
 
 **Author: Josh Reeves**
 
-* 2.1 User Characteristics -- Reviewer: Josh O'Steen
-* 2.2 General Constraints -- Reviewer: Caleb Albertson
-* 2.3 Assumptions & Dependencies -- Reviewer: Emeka Okoye
+* 2.1 User Characteristics `Reviewer: Josh O'Steen`
+* 2.2 General Constraints `Reviewer: Caleb Albertson`
+* 2.3 Assumptions & Dependencies `Reviewer: Emeka Okoye`
 
 **Author: Emeka Okoye**
 
