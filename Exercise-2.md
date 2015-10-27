@@ -1,8 +1,8 @@
 **Author: Ben Friedman**
 
 * 3.2.1 Login -- _Reviewer: David Casper_
-* 3.2.7 Review Request -- Reviewer: Emeka Okoye
-* 3.2.8 Set Time Periods (Removed) -- Reviewer: Josh Reeves
+* 3.2.7 Review Request -- _Reviewer: Emeka Okoye_
+* 3.2.8 Set Time Periods (Removed) -- _Reviewer: Josh Reeves_
 
 **Author: Derek Kedigh**
 
