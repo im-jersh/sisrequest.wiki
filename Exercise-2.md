@@ -7,6 +7,7 @@
 **Author: Derek Kedigh**
 
 * Functional/Non-Functional Requirements `Reviewr: Josh O'Steen`
+* Use-Case Diagram `Reviewer: Josh O'Steen`
  
 **Author: Josh O'Steen**
 
@@ -18,6 +19,7 @@
 * 2.1 User Characteristics `Reviewer: Josh O'Steen`
 * 2.2 General Constraints `Reviewer: Caleb Albertson`
 * 2.3 Assumptions & Dependencies `Reviewer: Emeka Okoye`
+* Use-Case Annotation `Reviewer: David Casper`
 
 **Author: Emeka Okoye**
 
@@ -31,6 +33,7 @@
 * 3.2.4 Create Request `Reviewer: Josh O'Steen`
 * 3.2.5 View Request `Reviewer: Caleb Albertson`
 * 3.2.6 Print Request `Reviewer: Josh Reeves`
+* Entity Relationship Diagram `Reviewer: Ben Friedman`
 
 **Author: Caleb Albertson**
 
