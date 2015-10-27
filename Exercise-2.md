@@ -19,7 +19,7 @@
 * 2.1 User Characteristics `Reviewer: Josh O'Steen`
 * 2.2 General Constraints `Reviewer: Caleb Albertson`
 * 2.3 Assumptions & Dependencies `Reviewer: Emeka Okoye`
-* Use-Case Annotation `Reviewer: David Casper`
+* Use-Case Diagram Annotation `Reviewer: David Casper`
 
 **Author: Emeka Okoye**
 
@@ -27,6 +27,7 @@
 * 3.1.2 Hardware Interfaces `Reviewer: Ben Friedman`
 * 3.1.3 Software Interfaces `Reviewer: Josh Reeves`
 * 3.1.4 Communication Interfaces `Reviewer: David Casper`
+* Entity Relationship Diagram Annotation `Reviewer: Derek Kedigh`
 
 **Author: David Casper**
 
