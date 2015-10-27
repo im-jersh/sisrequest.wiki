@@ -1,23 +1,23 @@
 **Author: Ben Friedman**
 
-* 3.2.1 Login
-* 3.2.8 Review Request
-* 3.2.9 Set Time Periods (Removed)
+* 3.2.1 Login -- Reviewer: David Casper
+* 3.2.7 Review Request -- Reviewer: Emeka Okoye
+* 3.2.8 Set Time Periods (Removed) -- Reviewer: Josh Reeves
 
 **Author: Derek Kedigh**
 
-* Functional/Non-Functional Requirements
-
+* Functional/Non-Functional Requirements -- Reviewr: Josh O'Steen
+ 
 **Author: Josh O'Steen**
 
-* 3.2.2 Forgot username/password
+* 3.2.2 Forgot username/password 
 * 3.2.3 Reset Passowrd
 
 **Author: Josh Reeves**
 
-* 2.1 User Characteristics
-* 2.2 General Constraints
-* 2.3 Assumptions & Dependencies
+* 2.1 User Characteristics -- Reviewer: Josh O'Steen
+* 2.2 General Constraints -- Reviewer: Caleb Albertson
+* 2.3 Assumptions & Dependencies -- Reviewer: Emeka Okoye
 
 **Author: Emeka Okoye**
 
