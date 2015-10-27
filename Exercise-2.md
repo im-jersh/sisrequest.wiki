@@ -10,8 +10,8 @@
  
 **Author: Josh O'Steen**
 
-* 3.2.2 Forgot username/password 
-* 3.2.3 Reset Passowrd
+* 3.2.2 Forgot username/password `Reviewer: Derek Kedigh`
+* 3.2.3 Reset Passowrd `Reviewer: Caleb Albertson`
 
 **Author: Josh Reeves**
 
@@ -21,10 +21,10 @@
 
 **Author: Emeka Okoye**
 
-* 3.1.1 User Interfaces
-* 3.1.2 Hardware Interfaces
-* 3.1.3 Software Interfaces
-* 3.1.4 Communication Interfaces
+* 3.1.1 User Interfaces `Reviewer: Derek Kedigh`
+* 3.1.2 Hardware Interfaces `Reviewer: Ben Friedman`
+* 3.1.3 Software Interfaces `Reviewer: Josh Reeves`
+* 3.1.4 Communication Interfaces `Reviewer: David Casper`
 
 **Author: David Casper**
 
