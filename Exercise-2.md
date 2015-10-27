@@ -28,9 +28,9 @@
 
 **Author: David Casper**
 
-* 3.2.4 Create Request
-* 3.2.5 View Request
-* 3.2.6 Print Request
+* 3.2.4 Create Request `Reviewer: Josh O'Steen`
+* 3.2.5 View Request `Reviewer: Caleb Albertson`
+* 3.2.6 Print Request `Reviewer: Josh Reeves`
 
 **Author: Caleb Albertson**
 
