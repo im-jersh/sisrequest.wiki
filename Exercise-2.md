@@ -3,6 +3,7 @@
 * 3.2.1 Login `Reviewer: David Casper`
 * 3.2.7 Review Request `Reviewer: Emeka Okoye`
 * 3.2.8 Set Time Periods (Removed) `Reviewer: Josh Reeves`
+* 4.3.2 Activity Diagram - Request `Reviewer: Caleb Albertson`
 
 **Author: Derek Kedigh**
 
@@ -13,6 +14,7 @@
 
 * 3.2.2 Forgot username/password `Reviewer: Derek Kedigh`
 * 3.2.3 Reset Passowrd `Reviewer: Caleb Albertson`
+* Activity Diagram Annotations `Reviewer: Josh Reeves`
 
 **Author: Josh Reeves**
 
@@ -40,3 +42,4 @@
 
 * Introduction `Reviewer: Josh Reeves`
 * Table of Contents `Reviewer: Derek Kedigh`
+* Activity Diagram - Login `Reviewer: Emeka Okoye`
