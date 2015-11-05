@@ -48,3 +48,6 @@ https://github.com/oriyentel/sisrequest/commit/6a70c25c2b445687fa349c37dd1203690
 
 * created login controller, view, and model
 https://github.com/oriyentel/sisrequest/commit/ab9131c1341c6a7e623aae073c4fee47272c84b4
+
+* added homeview.html, homestyle.css and images
+https://github.com/oriyentel/sisrequest/commit/06373a931f41495b82e594f9d04b7f5ac8e7f9ae
