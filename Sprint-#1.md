@@ -35,4 +35,4 @@ admin homepage coded in html.  all members were present.
 **Caleb Albertson**
 * Model class
 
-
+During the second meeting we had continuous issues with OpenShift. We were unable to import the database on the PHPMyAdmin Cartridge because the server is down, so we will have to have this done during our next meeting. 
