@@ -4,7 +4,7 @@ Sprint #1
 create cards and loosely allocate tasks.
 
 11/3 2nd meeting finialize erd,  finish sql file adding database tables, import seed data,
-admin homepage coded in html.  all members were present.
+admin homepage coded in html.  All members were present.
 
 **Josh O'Steen**
 * Designed mockup for the admin/SIS employee landing pages
