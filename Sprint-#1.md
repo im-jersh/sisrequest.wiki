@@ -10,3 +10,4 @@ admin homepage coded in html
 * Designed mockup for the admin/SIS employee landing pages
 * Set up codeigniter for local development environment
 * Set up the github repo
+* Helped finalize ERD and import tables and seed data into the database
