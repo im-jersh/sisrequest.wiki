@@ -25,7 +25,6 @@ admin homepage coded in html.  all members were present.
 
 **Emeka Okoye**
 * Create database
-* Finalize ERD
 * Seed data
  
 **Josh Reeves**
