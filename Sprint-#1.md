@@ -4,7 +4,7 @@ Sprint #1
 create cards and loosely allocate tasks.
 
 11/3 finialize erd,  finish sql file adding database tables, import seed data,
-admin homepage coded in html
+admin homepage coded in html.  all members present.
 
 **Josh O'Steen**
 * Designed mockup for the admin/SIS employee landing pages
@@ -34,3 +34,5 @@ admin homepage coded in html
 
 **Caleb Albertson**
 * Model class
+
+
