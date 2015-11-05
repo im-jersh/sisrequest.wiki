@@ -11,3 +11,15 @@ admin homepage coded in html
 * Set up codeigniter for local development environment
 * Set up the github repo
 * Helped finalize ERD and import tables and seed data into the database
+
+**Derek Kkedigh**
+*Designed mockup for the admin review/SIS employee landing pages
+*code homepage/ review page
+
+**Josh Reeves**
+*mockup login page
+*review/finalize erd
+
+**Ben Friedman**
+*login controller 
+*login view 
