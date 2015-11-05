@@ -5,3 +5,8 @@ create cards and loosely allocate tasks.
 
 11/3 finialize erd,  finish sql file adding database tables.  import seed data
 admin homepage coded in html
+
+**Josh O'Steen**
+* Designed mockup for the admin/SIS employee landing pages
+* Set up codeigniter for local development environment
+* Set up the github repo
