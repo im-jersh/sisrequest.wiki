@@ -7,3 +7,7 @@
 * David Casper
 * Derek Kedigh
 * Caleb Albertson
+
+**Table of Contents**
+
+1. [Exercise 2](https://github.com/oriyentel/sisrequest/wiki/Exercise-2)
