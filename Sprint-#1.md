@@ -33,4 +33,4 @@ admin homepage coded in html
 * review/finalize erd
 
 **Caleb Albertson**
-*model class
+* model class
