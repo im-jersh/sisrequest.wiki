@@ -16,10 +16,21 @@ admin homepage coded in html
 * Designed mockup for the admin review/SIS employee landing pages
 * code homepage/ review page
 
+**Ben Friedman**
+* login controller 
+* login view 
+
+**David Casper**
+* Finalize ERD
+
+**Emeka Okoye**
+* Create database
+* Finalize ERD
+* seed data
+ 
 **Josh Reeves**
 * mockup login page
 * review/finalize erd
 
-**Ben Friedman**
-* login controller 
-* login view 
+**Caleb Albertson**
+*model class
