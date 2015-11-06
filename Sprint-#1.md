@@ -48,10 +48,11 @@ https://github.com/oriyentel/sisrequest/commit/23797cbbbc7deee075e5ec6a77b4b690d
 2. Login Model `Lead: Caleb, Ben`
 https://github.com/oriyentel/sisrequest/commit/23797cbbbc7deee075e5ec6a77b4b690d90c16e4
 
-### Repository, PaaS, Framework
+### General
 1. Set up codeigniter for local development environment `Lead: Josh O.`
 2. Github Repo Organization `Lead: Josh O., Ben`
-3. OpenShift Deployment `Lead: Josh O.
+3. OpenShift Deployment `Lead: Josh O.`
+4. Sprint wiki `Lead: Ben, Josh R.`
 
 
 ------------------------------------------------------------------------------------------------------------------
