@@ -9,8 +9,7 @@ SIS requires a system that can digitally manage requests by department administr
 
 1. [Exercise 2](https://github.com/oriyentel/sisrequest/wiki/Exercise-2)
 2. [Sprint #1](https://github.com/oriyentel/sisrequest/wiki/Sprint-%231)
-
-
+3. [Sprint #2](https://github.com/oriyentel/sisrequest/wiki/Sprint-%232)
 
 ### **Group Members**
 
