@@ -28,7 +28,8 @@
 
 ### Database
 
-1. Finalize ERD `Lead: All`   
+1. Host Database on OpenShift PHPMyAdmin Cartridge (backlog) `Lead: Josh O`
+2. Re-Initialize DML `Lead: All`   
 
 
 ### User Interface
@@ -36,7 +37,7 @@
  
 
 ### Logic
-1. Login Controller `Lead: Ben`   
+1. Login Model `Lead: Ben, Josh O` 
 
 ### General
 1. 
