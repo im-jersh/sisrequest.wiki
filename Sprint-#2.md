@@ -36,8 +36,8 @@ https://github.com/oriyentel/sisrequest/commit/3d92780bd1d95047a75a5cd2b48b37d59
 ### User Interface
 1. Home View/Style/Images `Lead: Derek, Josh R`
 https://github.com/oriyentel/sisrequest/commit/75821f5a23aa0e5c970286924de5937e8f11cd31
-2. Review Page   
-                
+2. Review Page  `Lead: Caleb`
+               
  
 ### Logic
 1. Login Model `Lead: Ben, Josh O` 
