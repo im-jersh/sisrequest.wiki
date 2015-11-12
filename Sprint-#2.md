@@ -38,7 +38,7 @@ https://github.com/oriyentel/sisrequest/commit/3d92780bd1d95047a75a5cd2b48b37d59
 ### User Interface
 1. Home View/Style/Images `Lead: Derek, Josh R`
 https://github.com/oriyentel/sisrequest/commit/75821f5a23aa0e5c970286924de5937e8f11cd31
-2. Review Page  `Lead: Caleb`
+2. Review Page  `Lead: Caleb, Josh R`
                
  
 ### Logic
@@ -54,7 +54,7 @@ https://github.com/oriyentel/sisrequest/commit/a8305695ed2ba7a3968aaa33771b9dbcd
 ### General
 1. Security `Lead: David, Ben`
 https://github.com/oriyentel/sisrequest/commit/a61b15a18590bc3836174c5c145602280d8a08a2
-2. Wiki `Lead: Josh R, Ben, Caleb`
+2. Wiki `Lead: Josh R, Ben, Emeka, Josh O`
 3. Deployment `Lead: Ben`        
 http://bdfd63vm.cloudapp.net/sisrequestDeploy/          
   Login with username: admin | password: admin
