@@ -54,7 +54,8 @@ https://github.com/oriyentel/sisrequest/commit/a8305695ed2ba7a3968aaa33771b9dbcd
 ### General
 1. Security `Lead: David, Ben`
 https://github.com/oriyentel/sisrequest/commit/a61b15a18590bc3836174c5c145602280d8a08a2
-2. Wiki `Lead: Josh R, Ben, Emeka, Josh O`
+2. Wiki `Lead: Josh R, Ben, Emeka, Josh O`    
+https://github.com/oriyentel/sisrequest/wiki/Sprint-%232
 3. Deployment `Lead: Ben`        
 http://bdfd63vm.cloudapp.net/sisrequestDeploy/          
   Login with username: admin | password: admin
