@@ -51,9 +51,12 @@ https://github.com/oriyentel/sisrequest/commit/8ff898e022fdc5bed624d123bbb6c5e20
 
 ### General
 1. Security `Lead: David, Ben`
-https://github.com/oriyentel/sisrequest/commit/9f447def9dc86b70cfb3e744152b732b476a002e
 https://github.com/oriyentel/sisrequest/commit/a61b15a18590bc3836174c5c145602280d8a08a2
-https://github.com/oriyentel/sisrequest/commit/5aebc3eba87989e1aefc6aabb62f812f18b2dabf
+2. Wiki `Lead: Josh R, Ben`
+3. Deployment `Lead: Ben`
+
+###Testing 
+1. SQL Injections 
 
 
 ------------------------------------------------------------------------------------------------------------------
