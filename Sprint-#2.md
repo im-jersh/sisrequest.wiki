@@ -47,4 +47,4 @@
 ------------------------------------------------------------------------------------------------------------------
 
 
-Summary: 
+Summary:  Our biggest hurdle on sprint 1 was deploying our site and database onto openshift.  Since Ben was testing his work on Azure and it seemed to be working consistently for him we decided to continue to use his account to deploy the most recent versions of our code.
