@@ -8,8 +8,10 @@
 
 ### Objectives
 
-* Delegated sprint tasks
 * Everyone created sprint 2 git branch
+* Prototype on production environment
+* Be able to login/logout
+* Once logged in, display employees for user
 
 ### Attendees
 
