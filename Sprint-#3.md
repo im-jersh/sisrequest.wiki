@@ -41,7 +41,9 @@ https://github.com/oriyentel/sisrequest/commit/1ded38f8df88013718a2501e9b54c5b83
 1. 
 
 ###Testing 
-1. 
+1. Password field of Login form tested for SQL injection attacks using "1234' or '1=1" as the test condition.
+Login test failed initially, login was successful with above string. 
+Vulnerability was fixed in:
 
 
 
