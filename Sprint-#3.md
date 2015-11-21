@@ -56,7 +56,7 @@ https://github.com/oriyentel/sisrequest/commit/df4a40bbbe47f9ef775569605787629f8
 ### General
 1. Change layout & UI elements `Lead: Derek, Josh R`
 
-2.Wiki `Ben Friedman, Josh O'Steen, Emeka Okoye, David Casper, Derek Kedigh, Josh Reeves`
+2. Wiki `Ben Friedman, Josh O'Steen, Emeka Okoye, David Casper, Derek Kedigh, Josh Reeves`
 
 ###Testing 
 1. Password field of Login form tested for SQL injection attacks using "1234' or '1=1" as the test condition.
