@@ -58,8 +58,8 @@ https://github.com/oriyentel/sisrequest/commit/df4a40bbbe47f9ef775569605787629f8
 
 ###Testing 
 1. Password field of Login form tested for SQL injection attacks using "1234' or '1=1" as the test condition.
-Login test failed initially, login was successful with above string. 
-Vulnerability was fixed in: https://github.com/oriyental/sisrequest/commit/ea9a05e43fb08355a51114a74ea3cb3d805481b7
+Login test failed initially, login was successful with above string. `Lead: David`
+https://github.com/oriyental/sisrequest/commit/ea9a05e43fb08355a51114a74ea3cb3d805481b7
 2. XSS Cleaning enabled `Lead: David`
 https://github.com/oriyentel/sisrequest/commit/7b25bf104a5f103fae210dd934dbe3de8af8c7f5
 
