@@ -28,7 +28,7 @@
 ### Database
 1. Seed file `Lead: Emeka, Josh O`  
 https://github.com/oriyentel/sisrequest/commit/9f8e33ddcc8034ebdac352884747c63ea09a3563
-2. Request type tables for requests 100-149 seeded 'Lead: David'
+2. Request type tables for requests 100-149 seeded Lead: David
 https://github.com/oriyentel/sisrequest/commit/c8b6c8875c3753809dbbefbe56884a7169f296c0
 
 ### User Interface
