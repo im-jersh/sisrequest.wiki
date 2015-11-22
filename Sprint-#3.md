@@ -36,8 +36,10 @@ https://github.com/oriyentel/sisrequest/commit/c8b6c8875c3753809dbbefbe56884a716
 https://github.com/oriyentel/sisrequest/commit/1ded38f8df88013718a2501e9b54c5b83d817140 
 https://github.com/oriyentel/sisrequest/commit/5dc256e06384a41245e01f14e67d49ec64e7a048
 https://github.com/oriyentel/sisrequest/commit/4dd7675842a66337e84380a7f5f68db2b6bbbf12
-2. Style employee info section `Lead: Josh O`
-https://github.com/oriyentel/sisrequest/commit/d4d7af696946af48cf1e019da65d711c6a6c31dc              
+
+2. Style employee info section `Lead: Josh O, Josh  R`
+https://github.com/oriyentel/sisrequest/commit/d4d7af696946af48cf1e019da65d711c6a6c31dc 
+https://github.com/oriyentel/sisrequest/commit/47bbae36f5ff99768aa3d60eeac17359272dcfac             
  
 ### Logic
 1. Admin landing page - Pull all employees with their records `Lead: Josh O`
