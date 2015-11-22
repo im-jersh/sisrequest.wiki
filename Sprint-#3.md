@@ -32,8 +32,9 @@ https://github.com/oriyentel/sisrequest/commit/9f8e33ddcc8034ebdac352884747c63ea
 https://github.com/oriyentel/sisrequest/commit/c8b6c8875c3753809dbbefbe56884a7169f296c0
 
 ### User Interface
-1. Style navigation bar & data list `Lead: Josh O`
+1. Style navigation bar & data list `Lead: Josh O, Derek K`
 https://github.com/oriyentel/sisrequest/commit/1ded38f8df88013718a2501e9b54c5b83d817140 
+https://github.com/oriyentel/sisrequest/commit/5dc256e06384a41245e01f14e67d49ec64e7a048
 2. Style employee info section `Lead: Josh O`
 https://github.com/oriyentel/sisrequest/commit/d4d7af696946af48cf1e019da65d711c6a6c31dc              
  
